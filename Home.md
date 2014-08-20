@@ -19,3 +19,6 @@ Codeme Support Class:
 - Http::sendPostTo(). Http::sendGetTo(). Http::getDataUrl(). Http::copyDataUrl();
 - Dir::create(). Dir::listFiles();
 - File::exists(). File::create(). File::write(). File::writeoverride(). File::remove(). File::read(). File::readallline(). File::getcontenttype(). File::getmodifytime(). File::getcreatetime(). File::getextension(). File::getsize(). File::move(). File::copy(). File::rename(). File::name();
+- Uri::getNext();
+- Fileupload::isValid(). Fileupload::move(); Fileupload::getRealPath(). Fileupload::getClientOriginalName(). Fileupload:getSize(). Fileupload::getMimeType();
+- Alert::make();
