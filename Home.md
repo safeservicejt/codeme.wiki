@@ -9,8 +9,13 @@ Codeme Support Class:
 - Model::load();
 - Validator::make();
 - Request::get(). Request::has(). Request::only(). Request::except(). Request::all();
+- Input (same as Request)
 - Database::connect(). Database::query(). Database::fetch_assoc(). Database::insert_id(). Database::hasError(). Database::num_rows();
 - Cookie::get(). Cookie::make();
 - Session::get(). Session::make();
 - Response::json(). Response::download();
 - Cache::enable();
+- Redirect::to();
+- Http::sendPostTo(). Http::sendGetTo(). Http::getDataUrl(). Http::copyDataUrl();
+- Dir::create(). Dir::listFiles();
+- File::exists(). File::create(). File::write(). File::writeoverride(). File::remove(). File::read(). File::readallline(). File::getcontenttype(). File::getmodifytime(). File::getcreatetime(). File::getextension(). File::getsize(). File::move(). File::copy(). File::rename(). File::name();
