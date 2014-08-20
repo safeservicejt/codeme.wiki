@@ -1,5 +1,6 @@
 Welcome to the Codeme PHP Framework wiki!
-Facebook fan page: 
+Facebook fan page: https://www.facebook.com/pages/Codeme-Fastest-Php-Framework/849950458357382?ref=bookmarks
+.
 --------------------------------------------
 Codeme Support Class: 
 - Route::get();
