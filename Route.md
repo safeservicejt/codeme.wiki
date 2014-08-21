@@ -7,7 +7,9 @@ Route::get('test',function(){
 });
 
 //Use pattern
+
 Route::pattern('id','\d+');
+
 Route::get('example2/{id}','controller@functionname');
 
 Route::get('example2','controller@functionname');
