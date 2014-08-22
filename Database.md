@@ -61,3 +61,37 @@ echo $result;
 
 
 });
+
+---------------------------------------------------------------
+
+//Insert with ORM
+
+$user = Database::table('users');
+
+
+$user->username = 'test';
+
+$user->password = md5('demodemo');
+
+$id=$user->InsertOnSubmit();
+
+echo $id;
+
+//Update with ORM
+
+$user = Database::table('users');
+
+$user->where('userid',30)->where('fullname','safeservicejt');
+
+$user->username = 'testtest';
+$user->password = md5('fgfg');
+
+$user->SubmitChanges();
+
+//Delete with ORM
+
+$user = Database::table('users');
+
+$user->where('userid',30);
+
+$user->DeleteOnSubmit();
