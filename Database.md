@@ -66,7 +66,7 @@ echo $result;
 
 //Insert with ORM
 
-$user = Database::table('users');
+$user = new DatabaseORM('users');
 
 
 $user->username = 'test';
@@ -79,7 +79,7 @@ echo $id;
 
 //Update with ORM
 
-$user = Database::table('users');
+$user = new DatabaseORM('users');
 
 $user->where('userid',30)->where('fullname','safeservicejt');
 
@@ -90,7 +90,7 @@ $user->SubmitChanges();
 
 //Delete with ORM
 
-$user = Database::table('users');
+$user = new DatabaseORM('users');
 
 $user->where('userid',30);
 
