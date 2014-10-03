@@ -6,7 +6,7 @@ if(Uri::has('test'))
 
 {
 
-//do something there
+//do something there if isset 'test'
 
 }
 
@@ -14,7 +14,7 @@ if(Uri::has('test'))
 if($matches=Uri::match('test\/(\w+)'))
 {
 
-//do something there
+//do something there if after 'test' is a word
 
 $func=$matches[1]; // $func=analytic
 
@@ -23,6 +23,6 @@ $func=$matches[1]; // $func=analytic
 if(Uri::pattern('test\/\d+'))
 {
 
-//do something there
+//do something there if after 'test' is number
 
 }
