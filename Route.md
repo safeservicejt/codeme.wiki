@@ -8,16 +8,24 @@ Route::get('test',function(){
 
 //Use pattern
 
-Route::pattern('id','\d+');
+//You can write pattern direct in routename
 
-Route::get('example2/{id}','controller@functionname');
+Example: 
 
-Route::get('example2','controller@functionname');
+Route::get('admincp\/\w+\/(\d+)','admincp');
 
-Route::pattern('all','.*?');
+Or use Uri class to set permission of Uri
 
-Route::get('{all}',function(){
+Route::get('admincp',function(){
 
-    View::make('page_not_found');
+//It will return a page not found if not match pattern in Uri::allow()
+
+Uri::allow('admincp\/\w+\/(\d+)');
+
+
+//Call to Controller 'admincp' if pattern right.
+
+Controller::load('admincp');
+
 
 });
