@@ -28,7 +28,7 @@ if($valid)
 
 //Check valid of any string you wanna
 
-$valid=Validator::make(array(
+$valid=Validator::check(array(
 
 //username have min length is 5 & must is alpha (a-z A-Z)
 
