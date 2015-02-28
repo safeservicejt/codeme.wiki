@@ -16,7 +16,6 @@ In body.php template file:
 
 Also, you can write php code there. <?php echo 'Template';?>
 
-<hr>
 
 And many features in Codeme!
 
@@ -28,7 +27,7 @@ Example condition if, elseif, else:
 
 {elseif $count < 5}
 
-<b>Text 2</b>
+<a>Text 2</a>
 
 {else}
 
