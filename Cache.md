@@ -1,21 +1,7 @@
-//Use inside Route. Also, it can be use inside controller
+//Use for save string data into file with a keyname
 
-Route::get('test-cache',function(){
+Cache::saveKey('key_name_here',$dataToSave);
 
-//Default expires is 1 min
+//Load cache with a key name, return 'false' if key name not found
 
-Cache:enable();
-
-View::make('viewname');
-
-});
-
-Route::get('test-cache2',function(){
-
-//Change expires to 15 seconds
-
-Cache:enable(15); 
-
-View::make('viewname');
-
-});
+$data=Cache::loadKey('key_name_here',10);// 10 = seconds time to expires of key name | You can set -1 to unlimit time expires
